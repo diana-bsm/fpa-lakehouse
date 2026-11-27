@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Секреты — никогда не коммитить
+.env
+
+# Данные — не храним в git
+data/
+*.duckdb
+*.duckdb.wal
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Системные файлы
+Thumbs.db
+.DS_Store
